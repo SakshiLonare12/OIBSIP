@@ -1,100 +1,76 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2870
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Bold;\f1\froman\fcharset0 Times-Roman;}
-{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
-{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
-{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}
-{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}
-{\list\listtemplateid3\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid201\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid3}
-{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid4}}
-{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}}
-\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\deftab720
-\pard\pardeftab720\sa321\partightenfactor0
+# Customer Segmentation Analysis
 
-\f0\b\fs48 \cf0 \expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Customer Segmentation Analysis\
-\pard\pardeftab720\sa298\partightenfactor0
+## 1. Project Overview
+This project focuses on analyzing customer purchasing behaviour and dividing customers into different groups using RFM Analysis and K-Means Clustering.
 
-\fs36 \cf0 Project Overview\
-\pard\pardeftab720\sa240\partightenfactor0
+The analysis helps businesses understand their customers and develop targeted marketing strategies.
 
-\f1\b0\fs24 \cf0 This project focuses on analyzing customer purchasing behaviour and grouping customers into different segments using K-Means Clustering.\
-\pard\pardeftab720\sa298\partightenfactor0
+## 2. Objective
+- Identify different customer segments.
+- Understand customer purchasing behaviour.
+- Apply K-Means Clustering to group customers.
+- Generate useful business insights and marketing recommendations.
 
-\f0\b\fs36 \cf0 Objective\
-\pard\pardeftab720\sa240\partightenfactor0
+## 3. Dataset Information
+- **Dataset:** Online Retail Dataset
+- **Source:** UCI Machine Learning Repository
+- **Total Records:** 541,909
+- **Total Columns:** 8
+- **Customers Analyzed:** 4,338
 
-\f1\b0\fs24 \cf0 The main objective is to identify different customer groups based on their purchasing patterns using RFM Analysis.\
-\pard\pardeftab720\sa298\partightenfactor0
+## 4. Tools and Technologies
+- Python
+- Google Colab / Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
-\f0\b\fs36 \cf0 Dataset\
-\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
-\ls1\ilvl0
-\f1\b0\fs24 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Dataset Name: Online Retail Dataset\
-\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Source: UCI Machine Learning Repository\
-\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Original Records: 541,909\
-\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Columns: InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country.\
-\pard\pardeftab720\sa298\partightenfactor0
+## 5. Project Workflow
 
-\f0\b\fs36 \cf0 Tools and Technologies\
-\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
-\ls2\ilvl0
-\f1\b0\fs24 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Python\
-\ls2\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Google Colab\
-\ls2\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Pandas\
-\ls2\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 NumPy\
-\ls2\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Matplotlib\
-\ls2\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Scikit-learn\
-\pard\pardeftab720\sa298\partightenfactor0
+1. Loaded and explored the dataset.
+2. Checked missing values and inconsistent data.
+3. Cleaned the dataset for analysis.
+4. Performed descriptive statistical analysis.
+5. Created RFM features:
+   - **Recency:** How recently a customer purchased.
+   - **Frequency:** How often a customer purchased.
+   - **Monetary:** How much a customer spent.
+6. Applied StandardScaler for data standardisation.
+7. Used the Elbow Method to determine the optimal number of clusters.
+8. Applied K-Means Clustering with 3 clusters.
+9. Visualised customer segments using scatter plots.
+10. Analysed customer groups and their distribution.
 
-\f0\b\fs36 \cf0 Project Steps\
-\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
-\ls3\ilvl0
-\f1\b0\fs24 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Loaded and explored the dataset.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Checked missing values and duplicate records.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Cleaned the dataset.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Calculated total purchase amount.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	5	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Performed RFM Analysis.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	6	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Applied StandardScaler.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	7	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Used the Elbow Method.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	8	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Applied K-Means Clustering with 3 clusters.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	9	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Visualized customer segments.\
-\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	10	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Analyzed customer groups and prepared marketing recommendations.\
-\pard\pardeftab720\sa298\partightenfactor0
+## 6. Customer Segments
 
-\f0\b\fs36 \cf0 Customer Segments\
-\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
-\ls4\ilvl0
-\f1\b0\fs24 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Inactive Customers\
-\ls4\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Regular Customers\
-\ls4\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 Best Customers\
-\pard\pardeftab720\sa298\partightenfactor0
+The analysis identified three customer segments:
 
-\f0\b\fs36 \cf0 Conclusion\
-\pard\pardeftab720\sa240\partightenfactor0
+- **Regular Customers:** 3,230 customers.
+- **Inactive Customers:** 1,082 customers.
+- **Best Customers:** 26 customers.
 
-\f1\b0\fs24 \cf0 The project successfully grouped 4,338 customers into 3 segments using RFM Analysis and K-Means Clustering. This helps businesses understand customer behaviour and develop better marketing strategies.\
-}
+## 7. Visualisations
+The project includes:
+- Elbow Method Graph.
+- K-Means Customer Segmentation Scatter Plot.
+- Customer Segment Distribution Bar Chart.
+- Dataset Overview.
+
+## 8. Business Insights and Recommendations
+
+- **Regular Customers:** Encourage repeat purchases through loyalty programs and special offers.
+- **Inactive Customers:** Use personalised offers and re-engagement campaigns to encourage purchases.
+- **Best Customers:** Provide exclusive rewards, premium offers and personalised services to maintain loyalty.
+
+## 9. Conclusion
+
+The project successfully analysed customer purchasing behaviour and grouped 4,338 customers into 3 segments using RFM Analysis and K-Means Clustering.
+
+The results help businesses understand customer groups and plan better marketing strategies to improve customer engagement and retention.
+
+## 10. Project Files
+- `Customer_Segmentation.ipynb` – Complete analysis and implementation.
+- `README.md` – Project documentation.
+- Screenshots – Graphs and visual outputs of the analysis.
